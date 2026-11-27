@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="unqualified">
+  <!-- Fake, minimal PersonSearch response. Illustrative only. -->
+  <xs:element name="PersonSearchResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="Person" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="PersonNumber" type="xs:long"/>
+              <xs:element name="LastName" type="xs:string"/>
+              <xs:element name="FirstName" type="xs:string"/>
+              <xs:element name="DateOfBirth" type="xs:date"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

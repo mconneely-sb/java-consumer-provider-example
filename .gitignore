@@ -1,0 +1,52 @@
+# Maven build output (both projects; includes generated JAXB sources and generated pacts)
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Eclipse / STS
+.classpath
+.project
+.settings/
+.apt_generated/
+.factorypath
+.springBeans
+bin/
+
+# VS Code
+.vscode/
+
+# NetBeans
+nbproject/private/
+nbbuild/
+nbdist/
+
+# Logs and dumps
+*.log
+*.dump
+*.dumpstream
+hs_err_pid*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local config / secrets
+.env
+*.env
+application-local.*
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Maven wrapper jar is tracked intentionally; ignore other tool leftovers
+dependency-reduced-pom.xml
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+release.properties
