@@ -74,7 +74,7 @@ This pulls the pacts for provider `java-servlet-provider` from your PactFlow ten
 ```
 cd java-servlet-provider
 mvn test -Dtest=ProviderPactFlowTest \
-  -Dpactbroker.url=https://<your-tenant>.pactflow.io \
+  -Dpactbroker.url=https://<your-pactflow-broker-url>
   -Dpactbroker.auth.token=<your-api-token>
 ```
 
